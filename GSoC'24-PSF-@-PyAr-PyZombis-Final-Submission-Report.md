@@ -39,10 +39,21 @@ Apart from the proposal, I contributed to the following
 |Lecture on Data Visualization using PyScript|https://github.com/PyAr/PyZombis/pull/364|Open|
 |PyScript Integrated Component|https://github.com/PyAr/PyZombis/pull/363|Open|
 |Added Unit Tests for Counters Lesson in Repetitions Chapter|https://github.com/PyAr/PyZombis/pull/360|Open|
-|ActiveCode Save progress feature|https://github.com/PyAr/RunestoneComponents/pull/1|Merged|
-|Gradable PyGame Challenge|https://github.com/PyAr/PyZombis/pull/285|Merged|
-|Custom PyGame Output Div Size|https://github.com/PyAr/RunestoneComponents/pull/2|Merged|
-|PyScript IDE Component|https://github.com/PyAr/PyZombis/pull/290|Open|
+|PoC: PyScript IDE Component|https://github.com/PyAr/PyZombis/pull/358|Open|
+|Fixed Footer|https://github.com/PyAr/PyZombis/pull/354|Open|
+|Pandas lecture using Pyscript|https://github.com/PyAr/PyZombis/pull/350|Open|
+|Fixed TWP52 Folder Structure|https://github.com/PyAr/PyZombis/pull/349|Open|
+|Added Google Log Puzzle Challenge|https://github.com/PyAr/PyZombis/pull/344|Open|
+|Added E2E Tests for Exceptions Lecture [TWP54]|https://github.com/PyAr/PyZombis/pull/328|Merged|
+|Added E2E Test for MVC [TWP52]|https://github.com/PyAr/PyZombis/pull/327|Merged|
+|Mordernized Exceptions [TWP54]|https://github.com/PyAr/PyZombis/pull/323|Merged|
+|Modernizes MVC|https://github.com/PyAr/PyZombis/pull/322|Merged|
+|Fixes Issue #215|https://github.com/PyAr/PyZombis/pull/316|Closed|
+|Overline fix in Web Dev lecture [TWP65]|https://github.com/PyAr/PyZombis/pull/314|Open|
+|Added missing Reto_02_en challenge|https://github.com/PyAr/PyZombis/pull/309|Open|
+|Fix: Navbar Components|https://github.com/PyAr/PyZombis/pull/308|Merged|
+
+
 
 
 ## Issue tickets raised/ solved/ completed
