@@ -60,11 +60,16 @@ Apart from the proposal, I contributed to the following
 
 |Issue|Link|Status|
 |-----|----|------|
-|Broken Reddit Exercise|https://github.com/PyAr/PyZombis/issues/289|Open|
-|Reto02 Translation|https://github.com/PyAr/PyZombis/issues/288|Open|
-|E2E test coverage|https://github.com/PyAr/PyZombis/issues/283|Solved & Closed|
-|Save progress feature|https://github.com/PyAr/PyZombis/issues/251|Solved & Closed|
-|Google Intermediate Exercise|https://github.com/PyAr/PyZombis/issues/248|Solved & Closed|
+|Unit test to grade input/output beginner exercises|https://github.com/PyAr/PyZombis/issues/245|Open|
+|Fix "User not logged In" displaying in the footer|https://github.com/PyAr/PyZombis/issues/353|Solved & Closed|
+|Add pandas lecture|https://github.com/PyAr/PyZombis/issues/275|Open|
+|Fix folder structure for MVC lecture [TWP52]|https://github.com/PyAr/PyZombis/issues/348|Solved & Closed|
+|Implement advanced extra interactive challenge (Google)|https://github.com/PyAr/PyZombis/issues/249|Open|
+|Modernize MVC & exceptions example app [TWP52] [TWP54]|https://github.com/PyAr/PyZombis/issues/217|Open|
+|University Domains API broken [TWP45]|https://github.com/PyAr/PyZombis/issues/215|Open|
+|Fix Overline error in toctree_en|https://github.com/PyAr/PyZombis/issues/313|Solved & Closed|
+|Translate Reto02 to english and add e2e tests|https://github.com/PyAr/PyZombis/issues/288|Open|
+|Fix Navbar Elements|https://github.com/PyAr/PyZombis/issues/307|Solved & Closed|
 
 ## Commit Log for PyZombis
 
