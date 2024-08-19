@@ -29,7 +29,7 @@ Apart from the proposal, I contributed to the following
  
 
 
-## PRs I made
+## PRs I made in PyZombis
 
 |PR Name|PR Link|PR Status|
 |-------|-------|---------|
@@ -70,6 +70,11 @@ Apart from the proposal, I contributed to the following
 |Fix Overline error in toctree_en|https://github.com/PyAr/PyZombis/issues/313|Solved & Closed|
 |Translate Reto02 to english and add e2e tests|https://github.com/PyAr/PyZombis/issues/288|Open|
 |Fix Navbar Elements|https://github.com/PyAr/PyZombis/issues/307|Solved & Closed|
+
+## PRs I made in RS monorepo
+|PR Name|PR Link|PR Status|
+|-------|-------|---------|
+|Brython as a Python 3 interpreter for activecode|https://github.com/RunestoneInteractive/rs/pull/489|Open|
 
 ## Commit Log for PyZombis
 
