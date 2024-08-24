@@ -49,8 +49,8 @@ Apart from the proposal, I contributed to the following
 |Mordernized Exceptions [TWP54]|https://github.com/PyAr/PyZombis/pull/323|Merged|
 |Modernizes MVC|https://github.com/PyAr/PyZombis/pull/322|Merged|
 |Fixes Issue #215|https://github.com/PyAr/PyZombis/pull/316|Closed|
-|Overline fix in Web Dev lecture [TWP65]|https://github.com/PyAr/PyZombis/pull/314|Open|
-|Added missing Reto_02_en challenge|https://github.com/PyAr/PyZombis/pull/309|Open|
+|Overline fix in Web Dev lecture [TWP65]|https://github.com/PyAr/PyZombis/pull/314|Merged|
+|Added missing Reto_02_en challenge|https://github.com/PyAr/PyZombis/pull/309|Merged|
 |Fix: Navbar Components|https://github.com/PyAr/PyZombis/pull/308|Merged|
 
 
